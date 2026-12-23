@@ -68,36 +68,56 @@ h1{margin:0;font-size:clamp(56px,10.4vw,132px);text-shadow:0 5px 0 #06163c,0 0 3
 <style>
 #list{list-style:none;margin:34px 0 0;padding:0;border-top:1px solid var(--line)}
 #list li{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) auto;gap:8px 28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.get{display:flex;gap:10px}.get .btn:first-child{flex:1}
 .ver{font-size:clamp(40px,5vw,56px)}#list small{display:block;font-size:15px;color:var(--soft)}
 #list li:first-child .ver{color:var(--sky)}
 @media(max-width:640px){#list li{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+#video .in{max-width:980px;display:flex;flex-direction:column}#video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin-top:28px;background:#000;box-shadow:0 0 0 1px var(--line),0 24px 60px #020a22}
+</style>
+<!-- YOUR VIDEO: paste your YouTube link between the quotes in data-youtube="" and this part shows up -->
+<section class="band" id="video" data-youtube="https://youtu.be/RH05L6yVa9I" hidden><div class="in">
+<h2>Watch how it works</h2>
+<p class="lead">How to download the mod, install it and use it.</p>
+<p style="order:2;margin-top:18px"><a href="https://youtu.be/RH05L6yVa9I" target="_blank" rel="noopener">Open it on YouTube</a></p>
+</div></section>
 <section class="band" id="download"><div class="in">
 <h2>Pick your Minecraft version</h2>
 <p class="lead">All four have the same features. Mod version 2.2, free to download.</p>
 <ul id="list">
-<li><b class="ver">26.4</b><span>Newest Minecraft<small>Also for 26.4.1. Needs Fabric Loader 0.20 or newer.</small></span><a class="btn main" download href="downloads/mejro-donutsmp-mod-26.4-2.2.jar">Download 26.4</a></li>
-<li><b class="ver">26.3</b><span>Minecraft 26.3<small>Needs Fabric Loader 0.19.3 or newer.</small></span><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.3-2.2.jar">Download 26.3</a></li>
-<li><b class="ver">26.2</b><span>Minecraft 26.2<small>Needs Fabric Loader 0.19 or newer.</small></span><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.2-2.2.jar">Download 26.2</a></li>
-<li><b class="ver">1.21.11</b><span>Minecraft 1.21.11<small>Needs Fabric Loader 0.18.1 or newer.</small></span><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-1.21.11-2.2.jar">Download 1.21.11</a></li>
+<li><b class="ver">26.4</b><span>Newest Minecraft<small>Also for 26.4.1. Needs Fabric Loader 0.20 or newer.</small></span><div class="get"><a class="btn main" download href="downloads/mejro-donutsmp-mod-26.4-2.2.jar" aria-label="Download 26.4 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.4-2.2.zip" aria-label="Download 26.4 as zip">.zip</a></div></li>
+<li><b class="ver">26.3</b><span>Minecraft 26.3<small>Needs Fabric Loader 0.19.3 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.3-2.2.jar" aria-label="Download 26.3 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.3-2.2.zip" aria-label="Download 26.3 as zip">.zip</a></div></li>
+<li><b class="ver">26.2</b><span>Minecraft 26.2<small>Needs Fabric Loader 0.19 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.2-2.2.jar" aria-label="Download 26.2 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.2-2.2.zip" aria-label="Download 26.2 as zip">.zip</a></div></li>
+<li><b class="ver">1.21.11</b><span>Minecraft 1.21.11<small>Needs Fabric Loader 0.18.1 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-1.21.11-2.2.jar" aria-label="Download 1.21.11 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-1.21.11-2.2.zip" aria-label="Download 1.21.11 as zip">.zip</a></div></li>
 </ul>
+<p class="lead" style="margin-top:24px">Both files have the same mod inside. If your browser doesn't let you download the .jar, take the .zip and unzip it first.</p>
 </div></section>
 
 <style>
 .look{background:var(--deep)}
-.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:36px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 30px;margin-top:36px}
 .shots figure{margin:0}.shots img{width:100%;border-radius:10px;box-shadow:0 16px 40px #020a2299}
+.shots button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px}
+#big{border:0;padding:0;background:none;width:min(1326px,94vw,calc((100vh - 110px)*1.66));max-width:none;max-height:none;margin:auto}#big::backdrop{background:#030b22e6}#big img{border-radius:10px;width:100%}#big .btn{margin:0 0 12px auto;display:flex;border:0;cursor:pointer}
 .shots h3{font-size:32px;margin:20px 0 6px}.shots p{color:var(--soft)}
 @media(max-width:860px){.shots{grid-template-columns:minmax(0,1fr);gap:40px;max-width:560px}}
 </style>
 <section class="band look"><div class="in">
 <h2>What you get</h2>
-<p class="lead">Press O in the game to open the menu. The pictures are previews of it.</p>
+<p class="lead">Press O in the game to open the menu. The pictures are previews with example numbers. Click one to make it bigger.</p>
 <div class="shots">
 <figure><img src="img/profit.png" alt="Profit page of the mod menu with three example profit boxes" loading="lazy"><h3>Profit of the day</h3><p>A small box shows what you won or lost today. Every day is saved, so you can look back at the graph.</p></figure>
 <figure><img src="img/popup.png" alt="Popup page showing an example payment from Steve" loading="lazy"><h3>Payment popup</h3><p>A popup and a sound when someone pays you a big amount. Pay guard asks you before you send a lot of money.</p></figure>
 <figure><img src="img/themes.png" alt="Menu settings page with sixteen colour themes" loading="lazy"><h3>Your own look</h3><p>16 themes, 11 backgrounds and animations you can turn on or off. Move and resize every box.</p></figure>
+<figure><img src="img/day.png" alt="Stats page with a profit graph for one example day" loading="lazy"><h3>Graph for every day</h3><p>Point at the graph to see how much you had at that time.</p></figure>
+<figure><img src="img/days.png" alt="Stats page with a bar for each of the last 30 example days" loading="lazy"><h3>Your last 30 days</h3><p>See your best day, your worst day and your average.</p></figure>
+<figure><img src="img/streak.png" alt="Win streak page with a win streak box showing 3" loading="lazy"><h3>Win streak</h3><p>Count your wins with /win and /lose, or with a key.</p></figure>
+<figure><img src="img/guide.png" alt="Steps in the menu for connecting a TikTok chat" loading="lazy"><h3>Help with TikTok</h3><p>The menu shows you each step to connect your live chat.</p></figure>
+<figure><img src="img/guard.png" alt="Pay guard page with the amount it asks from" loading="lazy"><h3>Pay guard</h3><p>Choose from which amount the mod asks before you pay.</p></figure>
+<figure><img src="img/sounds.png" alt="Sounds page with payment sound and volume" loading="lazy"><h3>Sounds</h3><p>Pick the sound you hear when you get paid.</p></figure>
 </div>
+<dialog id="big"><button class="btn main">Close</button><img alt=""></dialog>
 </div></section>
 
 <style>
@@ -109,7 +129,7 @@ h1{margin:0;font-size:clamp(56px,10.4vw,132px);text-shadow:0 5px 0 #06163c,0 0 3
 @media(max-width:760px){.live .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band live"><div class="in">
-<div><h2>Giveaways from your live chat</h2><p>Viewers join from your stream chat, then the mod picks a winner on your screen. Choose one of eight games. The mod also shows you how to get the key for TikTok and YouTube.</p></div>
+<div><h2>Giveaways from your live chat</h2><p>Viewers join from your stream chat, then the mod picks a winner on your screen. Choose one of eight games. The mod also shows you how to connect TikTok, YouTube and Twitch.</p></div>
 <ul class="games"><li>Roulette</li><li>Wheel</li><li>Raffle</li><li>Coin flip</li><li>Race</li><li>High card</li><li>Bingo</li><li>Chips</li></ul>
 </div></section>
 
@@ -134,6 +154,13 @@ footer{padding:28px max(5vw,18px);border-top:1px solid var(--line);color:var(--s
 <footer><div class="in">Mejro DonutSMP Mod is a fan project. It is not made by or connected to DonutSMP, Mojang or Microsoft.</div></footer>
 
 <script>
+{
+const v=document.getElementById('video'),id=(v.dataset.youtube.match(/(?:v=|youtu\.be\/|shorts\/|live\/|embed\/)([\w-]{11})/)||[])[1];
+if(id){const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id;f.title='Mejro DonutSMP Mod video';f.allow='fullscreen; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';v.firstElementChild.append(f);v.hidden=false}
+const big=document.getElementById('big');
+document.querySelectorAll('.shots img').forEach(i=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Make bigger: '+i.alt);i.replaceWith(b);b.append(i);b.onclick=()=>{const g=big.querySelector('img');g.src=i.src;g.alt=i.alt;big.showModal()}});
+big.onclick=()=>big.close();
+}
 {
 // Pixel-art night: aurora, stars, snowy mountains, pines and a lake that mirrors them
 const c=document.getElementById('sky'),g=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)');
