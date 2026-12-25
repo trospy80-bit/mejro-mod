@@ -4,29 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mejro DonutSMP Mod</title>
-<meta name="claude:search" content="Download website for the Mejro DonutSMP Mod, a free Fabric mod for Minecraft. Visitors pick their Minecraft version, download the mod, read the install steps or join the Discord. Dark blue pixel-art landing page with a moving aurora over snowy mountains and a lake.">
-<meta name="description" content="Free Fabric mod for DonutSMP: daily profit, live chat giveaways, win streaks and payment popups. Download for Minecraft 1.21.11, 26.2, 26.3 and 26.4.">
-<meta property="og:title" content="Mejro DonutSMP Mod">
-<meta property="og:description" content="Free Fabric mod for DonutSMP. Download it for your Minecraft version.">
+<meta name="claude:search" content="Website for the Mejro DonutSMP Mod, a Fabric mod for Minecraft. A free version to download, and a $10 Premium +++ version with cinematic payment popups up to 100 billion, 108 live-chat giveaway games, 28 custom skies with videos, 100 minigames, 3D live auctions, a stream goal bar and recap. Premium is bought in the Discord with a support ticket. Dark blue pixel-art page with a moving aurora over snowy mountains.">
+<meta name="description" content="Mejro DonutSMP Mod for Minecraft. Free version to download, plus a $10 Premium +++ with insane payment popups up to $100 billion, 108 giveaway games, 28 custom skies, 3D auctions and more.">
+<meta property="og:title" content="Mejro DonutSMP Mod +++">
+<meta property="og:description" content="Free to download, or get Premium +++ for $10 — forever. Cinematic payment popups, 108 giveaway games, 28 custom skies and more.">
 <link rel="icon" href="img/head.png">
 <style>
 @font-face{font-family:"Jersey 15";font-weight:400;font-display:swap;src:url(fonts/jersey-15-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Figtree";font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Figtree";font-weight:600 700;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format("woff2")}
-:root{color-scheme:dark;--night:#061230;--deep:#0a1c47;--line:#23468f;--ink:#f1f7ff;--soft:#b5cbef;--sky:#6fc3ff;--ice:#c9ebff}
+:root{color-scheme:dark;--night:#061230;--deep:#0a1c47;--line:#23468f;--ink:#f1f7ff;--soft:#b5cbef;--sky:#6fc3ff;--ice:#c9ebff;--gold:#ffc83d;--goldline:#7a5a12}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;background:var(--night)}
 body{margin:0;background:var(--night);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.btn,.brand,.ver{font-family:"Jersey 15",ui-monospace,monospace;font-weight:400;line-height:1}
+h1,h2,h3,.btn,.brand,.ver,.price{font-family:"Jersey 15",ui-monospace,monospace;font-weight:400;line-height:1}
 h1{line-height:.86!important}
 h2{font-size:clamp(40px,5.6vw,62px);margin:0 0 12px}p{margin:0}a{color:var(--sky)}img{max-width:100%;display:block}
 .pix{image-rendering:pixelated}.in{max-width:1180px;margin:auto}
-.band{padding:clamp(52px,8vw,104px) max(5vw,18px)}.lead{color:var(--soft);max-width:56ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:10px 18px;border-radius:10px;font-size:23px;text-decoration:none;transition:transform .15s,background .15s}
+.band{padding:clamp(52px,8vw,104px) max(5vw,18px)}.lead{color:var(--soft);max-width:60ch}
+[hidden]{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:10px 18px;border-radius:10px;font-size:23px;text-decoration:none;transition:transform .15s,background .15s;cursor:pointer;border:0}
 .btn:hover{transform:translateY(-2px)}.btn svg{width:22px;height:22px;flex:none;fill:currentColor}
 .main{background:linear-gradient(#d3f0ff,#74c4ff);color:#06183e;box-shadow:inset 0 -4px 0 #3b8ee0,0 10px 30px #1f7be055}.main:hover{background:linear-gradient(#e8f8ff,#8dd0ff)}
 .ghost{background:#081a43d9;color:var(--ink);box-shadow:inset 0 0 0 1px #5b8bdc99}.ghost:hover{background:#12306f}
+.gold{background:linear-gradient(#ffe08a,#ffc327);color:#2a1c00;box-shadow:inset 0 -4px 0 #c88f10,0 10px 30px #ffb62e44}.gold:hover{background:linear-gradient(#fff0c0,#ffd45a)}
+.discord{background:#5865f2;color:#fff;box-shadow:inset 0 -4px 0 #3d47c4,0 10px 30px #5865f255}.discord:hover{background:#6b77ff}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
+.plus{color:var(--gold)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -41,30 +45,242 @@ header,.hi{position:relative;z-index:1}
 header{display:flex;align-items:center;gap:10px;width:100%;max-width:1240px;margin:auto;margin-block:0;padding:14px max(2vw,16px)}
 .brand{display:flex;align-items:center;gap:12px;margin-right:auto;color:var(--ink);text-decoration:none;font-size:30px}.brand img{width:36px}
 .hi{margin:auto;padding:24px 18px 14vh;text-align:center}
-.hi>img{width:clamp(76px,9vw,112px);margin:0 auto 22px}
-h1{margin:0;font-size:clamp(56px,10.4vw,132px);text-shadow:0 5px 0 #06163c,0 0 34px #04102ccc}h1 span{display:block;color:#8fd2ff}
-.hi p{margin:20px auto 30px;max-width:46ch;font-size:clamp(17px,1.7vw,20px);color:#dceaff;text-shadow:0 1px 8px #04102c}
+.hi>img{width:clamp(76px,9vw,112px);margin:0 auto 18px}
+.tag{display:inline-block;margin-bottom:14px;padding:6px 14px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:.02em;background:#ffc83d1f;color:#ffdd8a;box-shadow:inset 0 0 0 1px #ffc83d55}
+h1{margin:0;font-size:clamp(52px,10vw,128px);text-shadow:0 5px 0 #06163c,0 0 34px #04102ccc}h1 span{display:block;color:#8fd2ff}
+.hi p.sub{margin:20px auto 30px;max-width:50ch;font-size:clamp(17px,1.7vw,20px);color:#dceaff;text-shadow:0 1px 8px #04102c}
 .go{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.go .btn{min-height:58px;padding:14px 26px;font-size:27px}
-@media(max-width:560px){.brand span{display:none}header .btn{padding:10px 14px}.go{flex-direction:column;align-items:stretch;max-width:340px;margin:auto;width:100%}.go .btn{font-size:26px;padding-inline:14px;white-space:nowrap}}
+@media(max-width:700px){header .wide{display:none}}@media(max-width:560px){.brand span{display:none}header .btn{padding:10px 14px;font-size:20px}.go{flex-direction:column;align-items:stretch;max-width:360px;margin:auto;width:100%}.go .btn{font-size:25px;padding-inline:14px;white-space:nowrap}}
 </style>
 <div class="hero" id="top">
 <canvas id="sky" class="pix" aria-hidden="true"></canvas>
 <header>
 <a class="brand" href="#top" aria-label="Mejro DonutSMP Mod, back to top"><img class="pix" src="img/head.png" alt=""><span>Mejro</span></a>
+<a class="btn ghost wide" href="#compare">Free vs Premium</a>
 <a class="btn ghost" data-discord href="https://discord.gg/GM6e6CT8ra" target="_blank" rel="noopener">Discord</a>
-<a class="btn main" href="#download">Download</a>
+<a class="btn gold" href="#buy">Get Premium</a>
 </header>
 <main class="hi">
 <img class="pix" src="img/head.png" alt="Mejro's Minecraft head with a Santa hat">
+<span class="tag">★ NEW — Premium +++ is here</span>
 <h1>Mejro <span>DonutSMP Mod</span></h1>
-<p>See your profit for the day, run giveaways from your live chat and never miss a big payment.</p>
+<p class="sub">Daily profit, giveaways from your live chat, and payment popups that go all the way to <b class="plus">$100&nbsp;billion</b>. Free version to download, or go Premium <span class="plus">+++</span>.</p>
 <div class="go">
-<a class="btn main" href="#download">Get Mejro DonutSMP Mod <svg viewBox="0 0 12 12"><path d="M5 1h2v6h2v1H8v1H7v1H5V9H4V8H3V7h2z"/></svg></a>
-<a class="btn ghost" data-discord href="https://discord.gg/GM6e6CT8ra" target="_blank" rel="noopener"><svg viewBox="0 0 12 12"><path d="M1 1h10v7H6v1H5v1H4v1H3V8H1zM3 4v1h1V4zm2.5 0v1h1V4zM8 4v1h1V4z" fill-rule="evenodd"/></svg>Join Discord</a>
+<a class="btn gold" href="#buy">Get Premium +++ for $10 <svg viewBox="0 0 12 12"><path d="M5 1h2v6h2v1H8v1H7v1H5V9H4V8H3V7h2z"/></svg></a>
+<a class="btn ghost" id="watch" href="#show" hidden>Watch the video</a>
+<a class="btn ghost" href="#download">Free download</a>
 </div>
 </main>
 </div>
 
+<!-- THE SHOWCASE: put the YouTube link between the quotes in data-youtube="" and this part and its button show up -->
+<section class="band" id="show" data-youtube="" hidden><div class="in">
+<h2>See everything it can do</h2>
+<p class="lead">All popups, all 28 skies, every game and how to customize it.</p>
+</div></section>
+
+<!-- ===================== PREMIUM SHOWCASE ===================== -->
+<style>
+.pbanner{background:radial-gradient(120% 140% at 50% 0,#241a04,#0a1330 60%);text-align:center;border-bottom:1px solid #3a2f12}
+.pbanner h2{font-size:clamp(42px,6.2vw,74px)}.pbanner h2 .plus{text-shadow:0 0 30px #ffc83d66}
+.pbanner .lead{margin:0 auto;color:#e9d9ad}
+.vidwrap{max-width:720px;margin:34px auto 0;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #6a521a,0 26px 70px #000a}
+.vidwrap video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+
+
+.feats{background:var(--deep);padding-inline:max(5vw,18px)}
+.feat{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:36px 56px;align-items:center;max-width:1120px;margin:0 auto;padding:clamp(40px,6vw,72px) 0;border-bottom:1px solid #1b376f}
+.feat:last-child{border-bottom:0}
+.feat:nth-child(even) .media{order:2}
+.feat .media{border-radius:12px;overflow:hidden;box-shadow:0 18px 48px #020a2299;background:#071636;border:1px solid #214a86}
+.feat .media img,.feat .media video{display:block;width:100%}
+.feat h3{font-size:clamp(30px,3.6vw,44px);margin:0 0 12px}
+.feat h3 .plus{color:var(--gold)}
+.feat p{color:var(--soft);font-size:18px}
+.feat .mini{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.feat .mini li{font-size:14px;color:#dcecff;background:#102a5e;border:1px solid #2b519b;border-radius:999px;padding:5px 12px}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr);gap:20px;max-width:620px}.feat:nth-child(even) .media{order:0}}
+</style>
+
+<section class="band pbanner" id="premium"><div class="in">
+<span class="tag">Premium <span class="plus">+++</span></span>
+<h2>Payments that look <span class="plus">INSANE</span></h2>
+<p class="lead">Every big payment gets its own cinematic animation and sound — up to the full <b class="plus">$100&nbsp;BILLION</b> Big Bang.</p>
+<div class="vidwrap"><img src="img/p-100b.jpg" alt="The 100 billion payment popup with a crown, a planet and flying coins" data-zoom></div>
+<p style="margin-top:12px;color:#caba8e;font-size:14px">The $100,000,000,000 payment popup.</p>
+</div></section>
+
+<!-- ===================== SKIES ===================== -->
+<style>
+.skies{background:#04091c;text-align:center;border-block:1px solid #1b376f}
+.skies .lead{margin:0 auto}
+.skygrid{margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.skygrid figure{margin:0;position:relative;border-radius:12px;overflow:hidden;box-shadow:0 18px 48px #0009;background:#071636}
+.skygrid video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.skygrid figcaption{position:absolute;left:14px;bottom:10px;font:400 30px/1 "Jersey 15",monospace;text-shadow:0 2px 0 #000a,0 0 12px #000c}
+.allsky{margin:34px auto 0;max-width:900px;border-radius:12px;overflow:hidden}
+.skies .btn{margin-top:30px}
+@media(max-width:640px){.skygrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band skies" id="skies"><div class="in">
+<span class="tag">Premium <span class="plus">+++</span></span>
+<h2>28 skies you can fly under</h2>
+<p class="lead">Swap the Minecraft sky for a black hole, a galaxy or a donut the size of a planet. One for every theme.</p>
+<div class="skygrid">
+<figure><video data-auto src="vid/sky-black.mp4" poster="img/sky-black.jpg" muted loop playsinline preload="none"></video><figcaption>Black hole</figcaption></figure>
+<figure><video data-auto src="vid/sky-galaxy.mp4" poster="img/sky-galaxy.jpg" muted loop playsinline preload="none"></video><figcaption>Galaxy</figcaption></figure>
+<figure><video data-auto src="vid/sky-donut.mp4" poster="img/sky-donut.jpg" muted loop playsinline preload="none"></video><figcaption>Giant donut</figcaption></figure>
+<figure><video data-auto src="vid/sky-cyber.mp4" poster="img/sky-cyber.jpg" muted loop playsinline preload="none"></video><figcaption>Retro sun</figcaption></figure>
+<figure><video data-auto src="vid/sky-emerald.mp4" poster="img/sky-emerald.jpg" muted loop playsinline preload="none"></video><figcaption>Northern lights</figcaption></figure>
+<figure><video data-auto src="vid/sky-sunset.mp4" poster="img/sky-sunset.jpg" muted loop playsinline preload="none"></video><figcaption>Sunset</figcaption></figure>
+</div>
+<p class="lead" style="margin-top:40px">And here are all 28. Click to make it bigger.</p>
+<div class="allsky"><img src="img/p-skies.jpg" alt="All 28 custom skies next to each other" loading="lazy" data-zoom></div>
+<a class="btn gold" href="#buy">Get all 28 skies</a>
+</div></section>
+
+<section class="feats"><div class="in">
+<div class="feat">
+<div class="media"><img src="img/p-popups.jpg" alt="Nine payment popups from 500 million to 100 billion" loading="lazy" data-zoom></div>
+<div>
+<h3>11 payment popups</h3>
+<p>Fire, a bank vault, a storm, crystals, a galaxy, a black hole. The more someone pays you, the crazier it gets, and each popup has its own sound.</p>
+<ul class="mini"><li>Up to $100B</li><li>Own sounds</li><li>Animated payer name</li><li>Rainbow border</li></ul>
+</div>
+</div>
+
+<div class="feat">
+<div class="media"><img src="img/p-giveaway.jpg" alt="Six giveaway games, like Human Cannonball, Monster Trucks and Black Hole" loading="lazy" data-zoom></div>
+<div>
+<h3>108 giveaway games</h3>
+<p>Viewers join by typing in your chat. Then they get shot out of cannons, chased by a giant snake or pulled into a black hole until one winner is left.</p>
+<ul class="mini"><li>Twitch, YouTube, TikTok</li><li>1 to 2,500 players</li><li>Free version has 8</li></ul>
+</div>
+</div>
+
+<div class="feat">
+<div class="media"><img src="img/p-auction-stage.jpg" alt="The auction stage with a Block of Diamond and the highest bid" loading="lazy" data-zoom></div>
+<div>
+<h3>Live auctions on a 3D stage</h3>
+<p>A real stage appears in front of you in the world. Players bid with <b>/pay</b>, their name flies up, the hammer falls and the winner fills the screen. Or show it as a clean card.</p>
+<ul class="mini"><li>Any item</li><li>Stage or card</li><li>Only you see the stage</li></ul>
+</div>
+</div>
+
+<div class="feat">
+<div class="media"><img src="img/p-minigames.jpg" alt="Sixteen of the 100 minigames, like Minecart Rails, Maze Muncher and Aim Trainer" loading="lazy" data-zoom></div>
+<div>
+<h3>100 minigames in the menu</h3>
+<p>Bored in a queue? Play arcade, aim, memory, puzzle and word games, or play against bots. Your best scores are saved.</p>
+<ul class="mini"><li>Arcade</li><li>Aim</li><li>Puzzles</li><li>Against bots</li></ul>
+</div>
+</div>
+
+<div class="feat">
+<div class="media"><img src="img/p-goal.png" alt="A rainbow stream goal bar at 101 percent with confetti" loading="lazy" data-zoom></div>
+<div>
+<h3>Stream goal and recap</h3>
+<p>Pick a goal and the bar fills with every payment. At the end you get a recap card with your profit and top supporter.</p>
+<ul class="mini"><li>Last payment</li><li>Confetti</li><li>Your own picture on the card</li></ul>
+</div>
+</div>
+
+</div></section>
+
+<!-- ===================== FREE VS PREMIUM ===================== -->
+<style>
+.compare{background:var(--night)}
+.ctable{margin-top:34px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#081a40}
+.crow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.2fr)}
+.crow>div{display:flex;align-items:center}.crow>div:not(:first-child){justify-content:center}
+.crow>div{padding:15px 18px;border-top:1px solid #16315f}
+.crow>div:not(:first-child){text-align:center;border-left:1px solid #16315f}
+.chead>div{border-top:0;padding-top:20px;padding-bottom:20px}
+.chead .ph{background:#1c1402;color:var(--gold);font-family:"Jersey 15",monospace;font-size:26px}
+.chead .fh{font-family:"Jersey 15",monospace;font-size:26px;color:var(--sky)}
+.crow b{font-weight:600}
+.crow small{color:var(--soft);display:block;font-size:13.5px;margin-top:2px}
+.yes{color:#59e08a;font-weight:600}.no{color:#4f6187;color:#5b6f98}.val{color:#dceaff;font-size:15px}
+.pcell{background:#120d02}
+.crow.last>div{font-family:"Jersey 15",monospace;font-size:30px}
+.crow.last .pcell{color:var(--gold)}
+.ctable .buyrow{display:block;padding:20px;text-align:center;background:#140e02;border-top:1px solid #3a2f12}
+@media(max-width:620px){.crow{grid-template-columns:minmax(0,1.3fr) 1fr 1fr}.crow>div{padding:12px 10px;font-size:14px}.chead .ph,.chead .fh,.crow.last>div{font-size:20px}.crow small{display:none}}
+</style>
+<section class="band compare" id="compare"><div class="in">
+<h2>Free vs Premium <span class="plus">+++</span></h2>
+<p class="lead">Ten things here are only in Premium. You pay $10 once and keep it forever.</p>
+<div class="ctable">
+<div class="crow chead"><div></div><div class="fh">Free</div><div class="ph pcell">Premium +++</div></div>
+<div class="crow"><div>Daily profit, graphs and 30-day stats</div><div class="yes"><span aria-label="Yes">✓</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Win streaks</div><div class="yes"><span aria-label="Yes">✓</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Move and resize every box</div><div class="yes"><span aria-label="Yes">✓</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Name tags and chat colors</div><div class="yes"><span aria-label="Yes">✓</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Themes</div><div class="val">16</div><div class="pcell val"><b class="plus">28</b></div></div>
+<div class="crow"><div>Live chat giveaways</div><div class="val">8 games</div><div class="pcell val"><b class="plus">108 games</b></div></div>
+<div class="crow"><div>Payment popups</div><div class="val">Simple</div><div class="pcell val"><b class="plus">11 animations up to $100B</b></div></div>
+<div class="crow"><div>Pay guard</div><div class="val">Simple</div><div class="pcell val"><b class="plus">Animated, own text and colors</b></div></div>
+<div class="crow"><div>28 custom skies</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>100 minigames</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Live auctions with 3D stage</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Own sound for every popup</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Stream goal bar</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Stream recap card</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Song lyrics on screen and in the sky</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Auction house guard</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Calculator</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Better FPS mode</div><div class="no"><span aria-label="No">✗</span></div><div class="pcell yes"><span aria-label="Yes">✓</span></div></div>
+<div class="crow"><div>Minecraft version</div><div class="val">26.4, 26.3, 26.2, 1.21.11</div><div class="pcell val"><b class="plus">Made for your version</b></div></div>
+<div class="crow last"><div>Price</div><div>Free</div><div class="pcell">$10 forever</div></div>
+<div class="buyrow"><a class="btn gold" href="#buy">Get Premium +++ for $10</a></div>
+</div>
+</div></section>
+
+<!-- ===================== BUY PREMIUM ===================== -->
+<style>
+.buy{background:radial-gradient(120% 130% at 50% 0,#2a1e05,#081230 62%);text-align:center}
+.pricebig{font-family:"Jersey 15",monospace;font-size:clamp(78px,15vw,150px);color:var(--gold);line-height:.9;text-shadow:0 0 40px #ffc83d55;margin:6px 0}
+.pricebig small{font-size:.26em;color:#e9d9ad;display:block;letter-spacing:.04em}
+.bsteps{margin:40px auto 30px;padding:0;list-style:none;max-width:760px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:b}
+.bsteps li{counter-increment:b;background:#0c1838cc;border:1px solid #2b4b8f;border-radius:12px;padding:22px 16px}
+.bsteps li::before{content:counter(b);display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#241800;font-family:"Jersey 15",monospace;font-size:24px;margin-bottom:12px}
+.bsteps b{display:block;font-size:19px;margin-bottom:4px}
+.bsteps p{color:var(--soft);font-size:15px}
+.buy .big{min-height:64px;padding:16px 34px;font-size:30px}
+.fineprint{margin-top:18px;color:#9fb2d6;font-size:14px}
+@media(max-width:680px){.bsteps{grid-template-columns:1fr;max-width:380px}}
+</style>
+<section class="band buy" id="buy"><div class="in">
+<span class="tag">Premium <span class="plus">+++</span></span>
+<div class="pricebig">$10<small>once · yours forever</small></div>
+<p class="lead" style="margin:0 auto;color:#e9d9ad">No subscription. Your copy is made for your Minecraft name and your Minecraft version.</p>
+<ol class="bsteps">
+<li><b>Join the Discord</b><p>Click the button below and join the Mejro Discord server.</p></li>
+<li><b>Open a support ticket</b><p>Create a ticket and say you want Premium. Tell us your Minecraft name and version.</p></li>
+<li><b>Pay $10 &amp; get your copy</b><p>Pay once, and you get your own Premium jar, locked to your account.</p></li>
+</ol>
+<a class="btn discord big" data-discord href="https://discord.gg/GM6e6CT8ra" target="_blank" rel="noopener"><svg viewBox="0 0 12 12"><path d="M1 1h10v7H6v1H5v1H4v1H3V8H1zM3 4v1h1V4zm2.5 0v1h1V4zM8 4v1h1V4z" fill-rule="evenodd"/></svg>Join Discord &amp; open a ticket</a>
+<p class="fineprint">Payments are handled in the Discord ticket. One Minecraft account per purchase.</p>
+</div></section>
+
+<style>
+.faq{background:var(--night)}.faq dl{margin:34px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 48px}
+.faq dt{font:400 30px/1.05 "Jersey 15",monospace;margin-bottom:6px}.faq dd{margin:0;color:var(--soft)}
+@media(max-width:760px){.faq dl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band faq"><div class="in">
+<h2>Before you buy</h2>
+<dl>
+<div><dt>Do I pay every month?</dt><dd>No. It is $10 once and your copy is yours forever.</dd></div>
+<div><dt>Which Minecraft version?</dt><dd>Yours! Tell us your version in the ticket and we make the mod for it. You need Minecraft Java with Fabric and Fabric API.</dd></div>
+<div><dt>Can I share it with a friend?</dt><dd>No, it only works with the Minecraft name you give in the ticket. Your friend needs their own copy.</dd></div>
+<div><dt>Do my viewers need the mod?</dt><dd>No. They join giveaways by typing in your Twitch, YouTube or TikTok chat.</dd></div>
+<div><dt>My PC is slow. Is that okay?</dt><dd>There is a Better FPS mode that makes the effects lighter. You can also turn off anything you don't need.</dd></div>
+<div><dt>Not sure yet?</dt><dd>Try the <a href="#download">free version</a> first and see if you like the menu.</dd></div>
+</dl>
+</div></section>
+
+<!-- ===================== FREE DOWNLOAD ===================== -->
 <style>
 #list{list-style:none;margin:34px 0 0;padding:0;border-top:1px solid var(--line)}
 #list li{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) auto;gap:8px 28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
@@ -73,25 +289,16 @@ h1{margin:0;font-size:clamp(56px,10.4vw,132px);text-shadow:0 5px 0 #06163c,0 0 3
 #list li:first-child .ver{color:var(--sky)}
 @media(max-width:640px){#list li{grid-template-columns:minmax(0,1fr)}}
 </style>
-<style>
-#video .in{max-width:980px;display:flex;flex-direction:column}#video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin-top:28px;background:#000;box-shadow:0 0 0 1px var(--line),0 24px 60px #020a22}
-</style>
-<!-- YOUR VIDEO: paste your YouTube link between the quotes in data-youtube="" and this part shows up -->
-<section class="band" id="video" data-youtube="https://youtu.be/RH05L6yVa9I" hidden><div class="in">
-<h2>Watch how it works</h2>
-<p class="lead">How to download the mod, install it and use it.</p>
-<p style="order:2;margin-top:18px"><a href="https://youtu.be/RH05L6yVa9I" target="_blank" rel="noopener">Open it on YouTube</a></p>
-</div></section>
 <section class="band" id="download"><div class="in">
-<h2>Pick your Minecraft version</h2>
-<p class="lead">All four have the same features. Mod version 2.2, free to download.</p>
+<h2>Free version</h2>
+<p class="lead">Try the mod for free — daily profit, stats, win streaks, basic giveaways and popups. Pick your Minecraft version. Mod version 2.3.</p>
 <ul id="list">
-<li><b class="ver">26.4</b><span>Newest Minecraft<small>Also for 26.4.1. Needs Fabric Loader 0.20 or newer.</small></span><div class="get"><a class="btn main" download href="downloads/mejro-donutsmp-mod-26.4-2.2.jar" aria-label="Download 26.4 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.4-2.2.zip" aria-label="Download 26.4 as zip">.zip</a></div></li>
-<li><b class="ver">26.3</b><span>Minecraft 26.3<small>Needs Fabric Loader 0.19.3 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.3-2.2.jar" aria-label="Download 26.3 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.3-2.2.zip" aria-label="Download 26.3 as zip">.zip</a></div></li>
-<li><b class="ver">26.2</b><span>Minecraft 26.2<small>Needs Fabric Loader 0.19 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.2-2.2.jar" aria-label="Download 26.2 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.2-2.2.zip" aria-label="Download 26.2 as zip">.zip</a></div></li>
-<li><b class="ver">1.21.11</b><span>Minecraft 1.21.11<small>Needs Fabric Loader 0.18.1 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-1.21.11-2.2.jar" aria-label="Download 1.21.11 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-1.21.11-2.2.zip" aria-label="Download 1.21.11 as zip">.zip</a></div></li>
+<li><b class="ver">26.4</b><span>Newest Minecraft<small>Also for 26.4.1. Needs Fabric Loader 0.20 or newer.</small></span><div class="get"><a class="btn main" download href="downloads/mejro-donutsmp-mod-26.4-2.3.jar" aria-label="Download 26.4 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.4-2.3.zip" aria-label="Download 26.4 as zip">.zip</a></div></li>
+<li><b class="ver">26.3</b><span>Minecraft 26.3<small>Needs Fabric Loader 0.19.3 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.3-2.3.jar" aria-label="Download 26.3 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.3-2.3.zip" aria-label="Download 26.3 as zip">.zip</a></div></li>
+<li><b class="ver">26.2</b><span>Minecraft 26.2<small>Needs Fabric Loader 0.19 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.2-2.3.jar" aria-label="Download 26.2 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-26.2-2.3.zip" aria-label="Download 26.2 as zip">.zip</a></div></li>
+<li><b class="ver">1.21.11</b><span>Minecraft 1.21.11<small>Needs Fabric Loader 0.18.1 or newer.</small></span><div class="get"><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-1.21.11-2.3.jar" aria-label="Download 1.21.11 as jar">Download .jar</a><a class="btn ghost" download href="downloads/mejro-donutsmp-mod-1.21.11-2.3.zip" aria-label="Download 1.21.11 as zip">.zip</a></div></li>
 </ul>
-<p class="lead" style="margin-top:24px">Both files have the same mod inside. If your browser doesn't let you download the .jar, take the .zip and unzip it first.</p>
+<p class="lead" style="margin-top:24px">Both files have the same mod inside. If your browser won't download the .jar, take the .zip and unzip it first. Want everything? <a href="#buy">Get Premium +++</a>.</p>
 </div></section>
 
 <style>
@@ -104,35 +311,25 @@ h1{margin:0;font-size:clamp(56px,10.4vw,132px);text-shadow:0 5px 0 #06163c,0 0 3
 @media(max-width:860px){.shots{grid-template-columns:minmax(0,1fr);gap:40px;max-width:560px}}
 </style>
 <section class="band look"><div class="in">
-<h2>What you get</h2>
+<h2>What the free version has</h2>
 <p class="lead">Press O in the game to open the menu. The pictures are previews with example numbers. Click one to make it bigger.</p>
 <div class="shots">
-<figure><img src="img/profit.png" alt="Profit page of the mod menu with three example profit boxes" loading="lazy"><h3>Profit of the day</h3><p>A small box shows what you won or lost today. Every day is saved, so you can look back at the graph.</p></figure>
-<figure><img src="img/popup.png" alt="Popup page showing an example payment from Steve" loading="lazy"><h3>Payment popup</h3><p>A popup and a sound when someone pays you a big amount. Pay guard asks you before you send a lot of money.</p></figure>
-<figure><img src="img/themes.png" alt="Menu settings page with sixteen colour themes" loading="lazy"><h3>Your own look</h3><p>16 themes, 11 backgrounds and animations you can turn on or off. Move and resize every box.</p></figure>
-<figure><img src="img/day.png" alt="Stats page with a profit graph for one example day" loading="lazy"><h3>Graph for every day</h3><p>Point at the graph to see how much you had at that time.</p></figure>
-<figure><img src="img/days.png" alt="Stats page with a bar for each of the last 30 example days" loading="lazy"><h3>Your last 30 days</h3><p>See your best day, your worst day and your average.</p></figure>
-<figure><img src="img/streak.png" alt="Win streak page with a win streak box showing 3" loading="lazy"><h3>Win streak</h3><p>Count your wins with /win and /lose, or with a key.</p></figure>
-<figure><img src="img/guide.png" alt="Steps in the menu for connecting a TikTok chat" loading="lazy"><h3>Help with TikTok</h3><p>The menu shows you each step to connect your live chat.</p></figure>
-<figure><img src="img/guard.png" alt="Pay guard page with the amount it asks from" loading="lazy"><h3>Pay guard</h3><p>Choose from which amount the mod asks before you pay.</p></figure>
-<figure><img src="img/sounds.png" alt="Sounds page with payment sound and volume" loading="lazy"><h3>Sounds</h3><p>Pick the sound you hear when you get paid.</p></figure>
+<figure><img src="img/profit.png" alt="Profit page of the mod menu with three example profit boxes" loading="lazy" data-zoom><h3>Profit of the day</h3><p>A small box shows what you won or lost today. Every day is saved, so you can look back at the graph.</p></figure>
+<figure><img src="img/themes.png" alt="Menu settings page with sixteen colour themes" loading="lazy" data-zoom><h3>Your own look</h3><p>16 themes, 11 backgrounds and animations you can turn on or off. Move and resize every box.</p></figure>
+<figure><img src="img/days.png" alt="Stats page with a bar for each of the last 30 example days" loading="lazy" data-zoom><h3>Your last 30 days</h3><p>See your best day, your worst day and your average.</p></figure>
 </div>
-<dialog id="big"><button class="btn main">Close</button><img alt=""></dialog>
 </div></section>
 
 <style>
-.live{background:linear-gradient(100deg,#1660c4,#2f9bf0)}
-.live .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px 60px;align-items:center}
-.live p{color:#fff;max-width:50ch}
-.games{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;font:400 clamp(27px,3vw,36px)/1.2 "Jersey 15",monospace}
-.games li{padding:12px 0;border-bottom:2px solid #ffffff55}
-@media(max-width:760px){.live .in{grid-template-columns:minmax(0,1fr)}}
+#video .in,#show .in{max-width:980px;display:flex;flex-direction:column}#video iframe,#show iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin-top:28px;background:#000;box-shadow:0 0 0 1px var(--line),0 24px 60px #020a22}
 </style>
-<section class="band live"><div class="in">
-<div><h2>Giveaways from your live chat</h2><p>Viewers join from your stream chat, then the mod picks a winner on your screen. Choose one of eight games. The mod also shows you how to connect TikTok, YouTube and Twitch.</p></div>
-<ul class="games"><li>Roulette</li><li>Wheel</li><li>Raffle</li><li>Coin flip</li><li>Race</li><li>High card</li><li>Bingo</li><li>Chips</li></ul>
+<!-- YOUR VIDEO: paste your YouTube link between the quotes in data-youtube="" and this part shows up -->
+<section class="band" id="video" data-youtube="https://youtu.be/RH05L6yVa9I" hidden><div class="in">
+<h2>Watch how it works</h2>
+<p class="lead">How to download the mod, install it and use it.</p>
+<p style="order:2;margin-top:18px"><a href="https://youtu.be/RH05L6yVa9I" target="_blank" rel="noopener">Open it on YouTube</a></p>
 </div></section>
-
+<!-- ===================== INSTALL ===================== -->
 <style>
 .steps{margin:34px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
 .steps li{counter-increment:s;color:var(--soft)}.steps li::before{content:counter(s);display:block;font:400 68px/1 "Jersey 15",monospace;color:var(--sky);margin-bottom:10px}
@@ -141,7 +338,7 @@ h1{margin:0;font-size:clamp(56px,10.4vw,132px);text-shadow:0 5px 0 #06163c,0 0 3
 .help{margin-top:52px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center}
 footer{padding:28px max(5vw,18px);border-top:1px solid var(--line);color:var(--soft);font-size:15px}
 </style>
-<section class="band"><div class="in">
+<section class="band" style="background:var(--deep)"><div class="in">
 <h2>How to install</h2>
 <ol class="steps">
 <li><b>Install Fabric</b>Get it from <a href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener">fabricmc.net</a> and pick your Minecraft version.</li>
@@ -153,13 +350,32 @@ footer{padding:28px max(5vw,18px);border-top:1px solid var(--line);color:var(--s
 </div></section>
 <footer><div class="in">Mejro DonutSMP Mod is a fan project. It is not made by or connected to DonutSMP, Mojang or Microsoft.</div></footer>
 
+<style>
+#bar{position:fixed;z-index:5;left:50%;bottom:16px;translate:-50% 0;display:flex;align-items:center;gap:16px;padding:8px 8px 8px 20px;border-radius:14px;background:#0b1430f2;box-shadow:0 0 0 1px #7a5a12,0 14px 40px #000b;font-weight:600;white-space:nowrap;transition:opacity .25s,visibility .25s}
+#bar[data-off]{opacity:0;visibility:hidden}
+@media(max-width:480px){#bar{left:12px;right:12px;translate:none;justify-content:space-between}}
+</style>
+<div id="bar" data-off><span>$10 once, forever</span><a class="btn gold" href="#buy">Get Premium</a></div>
+<dialog id="big"><button class="btn main">Close</button><img alt=""></dialog>
+
 <script>
 {
-const v=document.getElementById('video'),id=(v.dataset.youtube.match(/(?:v=|youtu\.be\/|shorts\/|live\/|embed\/)([\w-]{11})/)||[])[1];
-if(id){const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id;f.title='Mejro DonutSMP Mod video';f.allow='fullscreen; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';v.firstElementChild.append(f);v.hidden=false}
 const big=document.getElementById('big');
-document.querySelectorAll('.shots img').forEach(i=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Make bigger: '+i.alt);i.replaceWith(b);b.append(i);b.onclick=()=>{const g=big.querySelector('img');g.src=i.src;g.alt=i.alt;big.showModal()}});
+document.querySelectorAll('img[data-zoom]').forEach(i=>{
+  i.style.cursor='zoom-in';
+  i.addEventListener('click',()=>{const g=big.querySelector('img');g.src=i.currentSrc||i.src;g.alt=i.alt;big.showModal()});
+});
 big.onclick=()=>big.close();
+// Videos load and play only while you can see them
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const seen=new IntersectionObserver(l=>l.forEach(e=>{const v=e.target;if(calm)v.controls=true;else if(e.isIntersecting)v.play().catch(()=>{v.controls=true});else v.pause()}),{threshold:.25});
+document.querySelectorAll('video[data-auto]').forEach(v=>{v.muted=true;seen.observe(v)});
+// The small buy bar: away at the top and while the price is on screen
+const bar=document.getElementById('bar'),hide=new Set();
+const near=new IntersectionObserver(l=>{l.forEach(e=>e.isIntersecting?hide.add(e.target):hide.delete(e.target));bar.toggleAttribute('data-off',hide.size>0)});
+near.observe(document.getElementById('top'));near.observe(document.getElementById('buy'));
+document.querySelectorAll('section[data-youtube]').forEach(y=>{const id=(y.dataset.youtube.match(/(?:v=|youtu\.be\/|shorts\/|live\/|embed\/)([\w-]{11})/)||[])[1];if(!id)return;
+const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id;f.title='Mejro DonutSMP Mod video';f.allow='fullscreen; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.loading='lazy';f.referrerPolicy='strict-origin-when-cross-origin';y.firstElementChild.append(f);y.hidden=false;if(y.id==='show')document.getElementById('watch').hidden=false});
 }
 {
 // Pixel-art night: aurora, stars, snowy mountains, pines and a lake that mirrors them
